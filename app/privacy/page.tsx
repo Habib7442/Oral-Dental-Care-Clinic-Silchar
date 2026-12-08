@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
 
               <div className="prose prose-plum max-w-none">
                 <p className="font-sans text-sm sm:text-base text-ink-700 leading-relaxed mb-6">
-                  At <strong className="text-plum-900">Oral & Dental Care Clinic</strong>, we are committed to protecting the privacy of our patients and visitors. This Privacy Policy describes how we collect, use, store, and safeguard your personal information when you visit our website at <a href="https://www.oraldentalcareclinic.com" className="text-plum-800 hover:text-gold-700 font-medium underline">oraldentalcareclinic.com</a> or utilize our online appointment request forms.
+                  At <strong className="text-plum-900">Oral & Dental Care Clinic</strong>, we are committed to protecting the privacy of our patients and visitors. This Privacy Policy describes how we collect, use, store, and safeguard your personal information when you visit our website at <a href="https://www.oralanddentalcareclinic.com" className="text-plum-800 hover:text-gold-700 font-medium underline">oralanddentalcareclinic.com</a> or utilize our online appointment request forms.
                 </p>
 
                 <h2 className="font-serif text-lg sm:text-xl font-semibold text-plum-800 mt-8 mb-4">

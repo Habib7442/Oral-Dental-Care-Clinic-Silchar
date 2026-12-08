@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const CANONICAL_SITE_URL = "https://www.oraldentalcareclinic.com";
+export const CANONICAL_SITE_URL = "https://www.oralanddentalcareclinic.com";
 
 interface MetadataProps {
   title?: string;
